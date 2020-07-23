@@ -7,11 +7,9 @@ Commands:
 **Set-MerakiAPI**
 
 * **Description**: Save configuration information in the user profile.
-
 * **Parameters**:
-
- * **APIKey**: Meraki API Key 
- * **OrgID**: Organizational ID
+* * **APIKey**: Meraki API Key 
+* * **OrgID**: Organizational ID
 
 
 **Get-MerakiOrganizations**
