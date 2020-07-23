@@ -97,7 +97,7 @@ Get VLANS from Multiple Networks without the progress bar
 * Description: Update the networks content filtering rules
 * Parameters:
 * *   id: Network ID
-* * *       Accepts Pipelne input
+* * *       Accepts Pipeline input
 * *   allowedURLPatterns: String array of URL patterns
 * *   blockedURLPatterns: String array od URL patterns
 * *   blockedURLCategories: String Array of URL Categories
