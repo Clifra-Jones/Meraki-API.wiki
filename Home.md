@@ -12,29 +12,36 @@ Commands:
 
 > **APIKey**: Meraki API Key 
 
-**OrgID**: Organizational ID
+>**OrgID**: Organizational ID
 
-Get-MerakiOrganizations
+**Get-MerakiOrganizations**
 
-Description: Retrieve the Organization information the user has access to.
+**Description**: Retrieve the Organization information the user has access to.
 
-Parameters:
+**Parameters**:
 
-  APIKey: Meraki API Key
+> **APIKey**: Meraki API Key
   
-Get-MerakiNetworks
-Description: Retrieve All networks in the Organization
+**Get-MerakiNetworks**
+**Description**: Retrieve All networks in the Organization
 
-Get-MerakiNetwork
-Description: Retrieve a specific network
-Parameters
-  NetworkID: The ID of the network to retrieve
+**Get-MerakiNetwork**
+
+**Description**: Retrieve a specific network
+
+**Parameters**:
+
+>**NetworkID**: The ID of the network to retrieve
  
-Get-MerakiNetworkDevices
-Description: Retrieve all devices in a network.
-Parameters:
-  id: Network ID
-      Accepts Pipeline input
+
+**Get-MerakiNetworkDevices**
+
+**Description**: Retrieve all devices in a network.
+
+**Parameters**:
+>   **id**: Network ID
+>       Accepts Pipeline input
+
 Examples:
 Get devices in a specific network
 >Get-MerakiNetworkDevices -id N-XXXXXXXXXXXXXXX
