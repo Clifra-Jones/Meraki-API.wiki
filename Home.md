@@ -14,22 +14,21 @@ Commands:
 
 **Get-MerakiOrganizations**
 
-**Description**: Retrieve the Organization information the user has access to.
+* **Description**: Retrieve the Organization information the user has access to.
 
-**Parameters**:
+* **Parameters**:
 
-> **APIKey**: Meraki API Key
+* * **APIKey**: Meraki API Key
+
   
 **Get-MerakiNetworks**
-**Description**: Retrieve All networks in the Organization
+* **Description**: Retrieve All networks in the Organization
 
 **Get-MerakiNetwork**
 
-**Description**: Retrieve a specific network
-
-**Parameters**:
-
->**NetworkID**: The ID of the network to retrieve
+* **Description**: Retrieve a specific network
+* **Parameters**:
+* * **NetworkID**: The ID of the network to retrieve
  
 
 **Get-MerakiNetworkDevices**
