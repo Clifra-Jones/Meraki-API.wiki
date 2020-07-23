@@ -57,7 +57,7 @@ Description: Get all devices in an organization
 * Description: Get all VLANS in a Meraki Network
 * Parameters:
 *   id: The network ID 
-* * *Accepts Pipeline entry
+* * * Accepts Pipeline entry
 * * NoProgress: Switch to no display progress bar.
 
 Examples: 
