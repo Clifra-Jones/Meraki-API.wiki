@@ -10,8 +10,8 @@ Commands:
 
 * **Parameters**:
 
-* * **APIKey**: Meraki API Key 
-* * **OrgID**: Organizational ID
+ * **APIKey**: Meraki API Key 
+ * **OrgID**: Organizational ID
 
 
 **Get-MerakiOrganizations**
