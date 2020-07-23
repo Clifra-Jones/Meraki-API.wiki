@@ -70,7 +70,7 @@ Get VLANS in a Network using the pipeline
 Get VLANS from Multiple Networks without the progress bar
 >Get-MerakiNetworks | Get-MerakiNetworkVLANS -NoProgress
 
-**Get-MerakiNetworkVLA**N
+**Get-MerakiNetworkVLAN**
 * Description: Get a specific VLAN
 * Parameters:
 * *   NetworkID: Network ID
@@ -86,6 +86,12 @@ Get VLANS from Multiple Networks without the progress bar
 * Description: Get Switch port settings for a device
 * Parameters:
 * *   serial: Serial Number of the device
+
+**Get-MerakiSSIDs**
+* Description: Get SSID associated with a network
+* Parameters:
+* * id: Network ID
+* * * Accepts pipeline input
 
 **Get-MerakiNetworkContentFilteringRules**
 * Description: Get content filtering rules for a network
