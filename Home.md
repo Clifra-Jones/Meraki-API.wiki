@@ -91,7 +91,7 @@ Get VLANS from Multiple Networks without the progress bar
 * Description: Get content filtering rules for a network
 * Parameters: 
 * *   id: Network ID
-* * *       Accepts Pipeline input
+* * *  Accepts Pipeline input
       
 **Update-MerakiNetworkContentFiltering**
 * Description: Update the networks content filtering rules
