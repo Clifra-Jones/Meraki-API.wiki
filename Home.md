@@ -33,11 +33,10 @@ Commands:
 
 **Get-MerakiNetworkDevices**
 
-**Description**: Retrieve all devices in a network.
-
-**Parameters**:
->   **id**: Network ID
->       Accepts Pipeline input
+* **Description**: Retrieve all devices in a network.
+* **Parameters**:
+* * **id**: Network ID
+* * * Accepts Pipeline input
 
 Examples:
 Get devices in a specific network
@@ -46,20 +45,21 @@ Get devices in a specific network
 Get-Devices using the pipeline
 >Get-MerakiNetworks | Get-MerakiDevices
 
-Get-MerakiNetworkDevice
-Description: Get a specific Device.
-Parameters: 
-  DeviceID: The device ID to retrieve
+**Get-MerakiNetworkDevic**e
+* Description: Get a specific Device.
+* Parameters: 
+*  * DeviceID: The device ID to retrieve
   
-Get-MerakiOrganizationDevices
+**Get-MerakiOrganizationDevices**
 Description: Get all devices in an organization
 
-Get-MerakiNetworkVLANS
-Description: Get all VLANS in a Meraki Network
-Parameters:
-  id: The network ID 
-      Accepts Pipeline entry
-  NoProgress: Switch to no display progress bar.
+**Get-MerakiNetworkVLANS**
+* Description: Get all VLANS in a Meraki Network
+* Parameters:
+*   id: The network ID 
+* * *Accepts Pipeline entry
+* * NoProgress: Switch to no display progress bar.
+
 Examples: 
 Get VLANS in a network
 >Get-MerakiNetworkVLANS -id N-XXXXXXXXXXXXXXX
@@ -70,38 +70,38 @@ Get VLANS in a Network using the pipeline
 Get VLANS from Multiple Networks without the progress bar
 >Get-MerakiNetworks | Get-MerakiNetworkVLANS -NoProgress
 
-Get-MerakiNetworkVLAN
-Description: Get a specific VLAN
-Parameters:
-  NetworkID: Network ID
-  id: VLAN ID
+**Get-MerakiNetworkVLA**N
+* Description: Get a specific VLAN
+* Parameters:
+* *   NetworkID: Network ID
+* *   id: VLAN ID
 
-Get-MerakiDeviceSwitchSettings
-Description: Get switch settings for a network
-Parameters:
-  id: Network ID
-      Accepts Pipeline input
+**Get-MerakiDeviceSwitchSettings**
+* Description: Get switch settings for a network
+* Parameters:
+* * id: Network ID
+* * * Accepts Pipeline input
 
-Get-MerakiDeviceSwitchPorts
-Description: Get Switch port settings for a device
-Parameters:
-  serial: Serial Number of the device
-  
-Get-MerakiNetworkContentFilteringRules
-Description: Get content filtering rules for a network
-Paramters: 
-  id: Network ID
-      Accepts Pipeline input
+* Get-MerakiDeviceSwitchPorts
+* Description: Get Switch port settings for a device
+* Parameters:
+* *   serial: Serial Number of the device
+
+**Get-MerakiNetworkContentFilteringRules**
+* Description: Get content filtering rules for a network
+* Paramters: 
+* *   id: Network ID
+* * *       Accepts Pipeline input
       
-Update-MerakiNetworkContentFiltering
-Description: Update the networks content filtering rules
-Parameters:
-  id: Network ID
-      Accepts Pipelne input
-  allowedURLPatterns: String array of URL patterns
-  blockedURLPatterns: String array od URL patterns
-  blockedURLCategories: String Array of URL Categories
-  urlCategoryListSize: Either 'topSites' or 'fullList'
+**Update-MerakiNetworkContentFilterin**g
+* Description: Update the networks content filtering rules
+* Parameters:
+* *   id: Network ID
+* * *       Accepts Pipelne input
+* *   allowedURLPatterns: String array of URL patterns
+* *   blockedURLPatterns: String array od URL patterns
+* *   blockedURLCategories: String Array of URL Categories
+* *   urlCategoryListSize: Either 'topSites' or 'fullList'
   
   
 
