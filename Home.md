@@ -56,7 +56,7 @@ Description: Get all devices in an organization
 **Get-MerakiNetworkVLANS**
 * Description: Get all VLANS in a Meraki Network
 * Parameters:
-*   id: The network ID 
+* *  id: The network ID 
 * * * Accepts Pipeline entry
 * * NoProgress: Switch to no display progress bar.
 
