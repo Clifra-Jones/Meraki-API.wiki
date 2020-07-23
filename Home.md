@@ -82,18 +82,18 @@ Get VLANS from Multiple Networks without the progress bar
 * * id: Network ID
 * * * Accepts Pipeline input
 
-* Get-MerakiDeviceSwitchPorts
+**Get-MerakiDeviceSwitchPorts**
 * Description: Get Switch port settings for a device
 * Parameters:
 * *   serial: Serial Number of the device
 
 **Get-MerakiNetworkContentFilteringRules**
 * Description: Get content filtering rules for a network
-* Paramters: 
+* Parameters: 
 * *   id: Network ID
 * * *       Accepts Pipeline input
       
-**Update-MerakiNetworkContentFilterin**g
+**Update-MerakiNetworkContentFiltering**
 * Description: Update the networks content filtering rules
 * Parameters:
 * *   id: Network ID
