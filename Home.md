@@ -52,6 +52,8 @@ Get-Devices using the pipeline
   
 **Get-MerakiOrganizationDevices**
 * **Description**: Get all devices in an organization
+* **Parameters**:
+* * **OrgID**: Organization ID, if omitted pulled from configuration file.
 
 **Get-MerakiNetworkDeviceUplink**
 * **Description**: Get uplink configuration for device
