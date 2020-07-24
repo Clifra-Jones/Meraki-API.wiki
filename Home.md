@@ -95,6 +95,11 @@ Get VLANS from Multiple Networks without the progress bar
 * **Description**: Get Switch port settings for a device
 * **Parameters**:
 * *   **serial**: Serial Number of the device
+* **Note**: You can pass multiple devices to this command and it will filter out devices that are not switches.
+**Example**
+>Get-MerakiNetworks |Where-Object {$_.Name -Like "*Dallas*"} | Get-MerakiDeviceSwitchPorts
+
+This will only get the ports for any MS switches in the network.
 
 **Get-MerakiSSIDs**
 * **Description**: Get SSID associated with a network
