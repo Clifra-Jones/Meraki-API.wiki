@@ -60,8 +60,6 @@ Get-Devices using the pipeline
 * * * Accepts value from pipeline
 * * **serial**: Serial number of the device
 
-
-
 **Get-MerakiNetworkVLANS**
 * **Description**: Get all VLANS in a Meraki Network
 * **Parameters**:
@@ -136,7 +134,7 @@ Get VLANS from Multiple Networks without the progress bar
 
 **Examples**
 Filter logs for last 10 days by Administrator.
-Get-MerakiOrganizationAdmins | Where-Object {$_.Name -eq "John Doe"} | Get-MerakiOrganizationConfigurationChanges -TimeSpan 10
+>Get-MerakiOrganizationAdmins | Where-Object {$_.Name -eq "John Doe"} | Get-MerakiOrganizationConfigurationChanges -TimeSpan 10
 
 Filter logs for changes to the Miami network that occurred between 6/1/2020 and 6/30/2020
-Get-MerakiNetworks | Where-Object {$_.Name -like "*Miami*"} | Get-MerakiOrganizationConfigurationChanges -StartTime "06/01/2020" -EndTime "06/30/2020"
+>Get-MerakiNetworks | Where-Object {$_.Name -like "*Miami*"} | Get-MerakiOrganizationConfigurationChanges -StartTime "06/01/2020" -EndTime "06/30/2020"
