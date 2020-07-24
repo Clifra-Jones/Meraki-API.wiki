@@ -55,6 +55,12 @@ Get-Devices using the pipeline
 * **Parameters**:
 * * **OrgID**: Organization ID, if omitted pulled from configuration file.
 
+**Get-MerakiApplienceVlanPorts**
+* **Description**: Get port configuration for appliance ports.
+* **Parameters**
+* * **id**: Network ID
+* * * Accepts Pipeline Input
+
 **Get-MerakiNetworkDeviceUplink**
 * **Description**: Get uplink configuration for device
 * **Parameters**:
