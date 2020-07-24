@@ -45,13 +45,22 @@ Get devices in a specific network
 Get-Devices using the pipeline
 >Get-MerakiNetworks | Get-MerakiDevices
 
-**Get-MerakiNetworkDevic**e
+**Get-MerakiNetworkDevice**
 * Description: Get a specific Device.
 * Parameters: 
 *  * DeviceID: The device ID to retrieve
   
 **Get-MerakiOrganizationDevices**
-Description: Get all devices in an organization
+* **Description**: Get all devices in an organization
+
+**Get-MerakiNetworkDeviceUplink**
+* **Description**: Get uplink configuration for device
+* **Parameters**:
+* * networkId: Network ID
+* * * Accepts value from pipeline
+* * * serial: Serial number of the device
+
+
 
 **Get-MerakiNetworkVLANS**
 * Description: Get all VLANS in a Meraki Network
@@ -109,6 +118,6 @@ Get VLANS from Multiple Networks without the progress bar
 * *   blockedURLCategories: String Array of URL Categories
 * *   urlCategoryListSize: Either 'topSites' or 'fullList'
   
-  
+
 
   
