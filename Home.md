@@ -181,6 +181,7 @@ Filter logs for changes to the Miami network that occurred between 6/1/2020 and 
 * * **id**: Network ID
 * * * Accepts pipeline input.
 * * **ProductType**: Can be one of wireless, appliance, switch, systemManager, camera, cellularGateway, 
+* * * Required
 * * **includedEventTypes**: Array of event types to include.
 * * **excludedEventTypes**: Array of event types to exclude.
 * * **deviceMac**: MAC address of device to filter on
