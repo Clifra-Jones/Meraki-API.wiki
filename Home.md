@@ -197,7 +197,7 @@ Note: You can get a list of event types in use for a network use the Get-MerakiN
 
 **Examples**:
 Get content filtering network events for a network.
->Get-MerakiNetworks |{$_.Name -like "*Dallas*"} | Get-MerakiNetworkEvents -includedEventTypes 'cf_block'
+>Get-MerakiNetworks |{$_.Name -like "*Dallas*"} | Get-MerakiNetworkEvents -includedEventTypes 'cf_block' -ProductType appliance
 
 Get network events for a specific client
 Get-MerakiNetworkEvents -clientName 'DALJohnDoe'
