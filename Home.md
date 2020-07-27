@@ -68,6 +68,12 @@ Get-Devices using the pipeline
 * * * Accepts value from pipeline
 * * **serial**: Serial number of the device
 
+**Get-MerakiNetworkUplinkSettings**
+* **Description**: Get uplink settings
+* **Parameters**:
+* * **id**: Network ID
+* * * Accepts pipeline input
+
 **Get-MerakiNetworkVLANS**
 * **Description**: Get all VLANS in a Meraki Network
 * **Parameters**:
@@ -106,6 +112,12 @@ Get VLANS from Multiple Networks without the progress bar
 >Get-MerakiNetworks |Where-Object {$_.Name -Like "*Dallas*"} | Get-MerakiDeviceSwitchPorts
 
 This will only get the ports for any MS switches in the network.
+
+**Get-MerakiApplianceVlanPorts**
+* **Description**: Get MX Appliance Port VLANS
+* **Parameters**:
+* * **id**: Network IS
+* * * Accepts pipeline input
 
 **Get-MerakiSSIDs**
 * **Description**: Get SSID associated with a network
@@ -151,3 +163,46 @@ Filter logs for last 10 days by Administrator.
 
 Filter logs for changes to the Miami network that occurred between 6/1/2020 and 6/30/2020
 >Get-MerakiNetworks | Where-Object {$_.Name -like "*Miami*"} | Get-MerakiOrganizationConfigurationChanges -StartTime "06/01/2020" -EndTime "06/30/2020"
+
+**Get-MerakiOrganizationConfigTemplates**
+* **Description**: Get configuration templates
+* **Parameters**:
+* * **OrgID**: Organization ID. If omitted will be read from config file.
+
+**Get-MerakiNetworkSiteToSiteVPN**
+* **Description**: Get Meraki Network Site-to-Site VPN settings
+* **Parameters**:
+* * **id**: Network ID
+* * * Accepts pipeline input.
+
+**Get-MerakiNetworkEvents**
+* **Description**: Get Meraki network events
+* **Parameters**:
+* * **id**: Network ID
+* * * Accepts pipeline input.
+* * **ProductType**: Can be one of wireless, appliance, switch, systemManager, camera, cellularGateway, 
+* * **includedEventTypes**: Array of event types to include.
+* * **excludedEventTypes**: Array of event types to exclude.
+* * **deviceMac**: MAC address of device to filter on
+* * **deviceName**: Name of device to filter on.
+* * **clientName**: Name of client to filter on.
+* * **clientIP**: IP of client to filter on.
+* * **clientMac**: MAC address of client to filter on.
+* * **smDeviceName**: System Manager name to filter on.
+* * **smDeviceMac**: System Manager MAC to filter on.
+* * **perPage**: Number of event to retrieve per page. Can be 3-5000, 5000 is default.
+
+Note: You can get a list of event types in use for a network use the Get-MerakiNetworkEventTypes
+
+**Examples**:
+Get content filtering network events for a network.
+>Get-MerakiNetworks |{$_.Name -like "*Dallas*"} | Get-MerakiNetworkEvents -includedEventTypes 'cf_block'
+
+Get network events for a specific client
+Get-MerakiNetworkEvents -clientName 'DALJohnDoe'
+
+**Get-MerakiNetworkEventTypes**
+* **Description**: Get event types in use for a network.
+* **Parameters**:
+* * **id**: Network ID.
+* * * Accepts pipeline input.
