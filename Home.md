@@ -152,6 +152,7 @@ Adding a new URL to the blocked URL Pattern
 >Get-MerakiNetworks | Where-Object {$_.Name -like "*Dallas*"} | Update-MerakiNetworkContentFiltering -allowedUrlPatterns $cfr.allowedUrlPattern -blockedUrlPatterns $cfr.blockedUrlPatterns -blockedUrlCategories $cfr.blockedUrlCategories -urlCategoryListSize $cfr.urlCategoryListSize
 
 or
+
 >Get-MerakiNetworks | Where-Object {$_.like "*Dallas*"} | Update-MerakiNetworkContentFiltering -ContentFilteringRules $cfr
 
   
