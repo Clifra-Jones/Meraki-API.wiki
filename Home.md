@@ -147,8 +147,11 @@ This will only get the ports for any MS switches in the network.
 You must pull the Content Filtering Rules using the function Get-MerakiNetworkContentFilteringRules and then modify the properties of that object.
 
 Adding a new URL to the blocked URL Pattern
+
 >$cfr = Get-MerakiNetworks | Where-Object {$_.Name -like "*Dallas*} | Get-MerakiNetworkContentFilteringRules
+
 >$cfr.blockedUrlPatterns += "example.com"
+
 >Get-MerakiNetworks | Where-Object {$_.Name -like "*Dallas*"} | Update-MerakiNetworkContentFiltering -allowedUrlPatterns $cfr.allowedUrlPattern -blockedUrlPatterns $cfr.blockedUrlPatterns -blockedUrlCategories $cfr.blockedUrlCategories -urlCategoryListSize $cfr.urlCategoryListSize
 
 or
