@@ -224,3 +224,26 @@ Get-MerakiNetworkEvents -clientName 'DALJohnDoe'
 * **Parameters**:
 * * **id**: Network ID.
 * * * Accepts pipeline input.
+
+**Get-MerakiOrganizationThirdPartyVPNPeers**
+* **Description**: Get third party VPN peers for the Organization
+* **Parameters**:
+* * **OrdID**: Organization ID
+* * * If omitted it will be read from configuration file.
+
+**Get-MerakiOrganizationInventory**
+* **Description**: Get inventory for the organization
+* **Parameters**:
+* * **OrgID**: Organization ID
+* * * If omitted will be read from configuration file
+
+**Get-MerakiNetworkSecurityEvents**
+* **Description**: Get network security events
+* **Parameters**:
+* * **id**: Network Id
+* * * Accepts pipeline input
+
+**Get-MerakiOrganizationSecurityEvents**
+* **Description**: Get security events for the Organization
+* **Parameters**:
+* * **OrgID**: Organization ID. If omitted will be read from configuration file.
