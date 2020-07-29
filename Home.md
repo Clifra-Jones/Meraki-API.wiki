@@ -133,13 +133,27 @@ This will only get the ports for any MS switches in the network.
       
 **Update-MerakiNetworkContentFiltering**
 * **Description**: Update the networks content filtering rules
+* * **NOTE**: This is a REPLACE operation not a merge! See examples below
 * **Parameters**:
 * *   **id**: Network ID
 * * * **Accepts **Pipeline input
-* *   **allowedURLPatterns**: String array of URL patterns
-* *   **blockedURLPatterns**: String array od URL patterns
-* *   **blockedURLCategories**: String Array of URL Categories
-* *   **urlCategoryListSize**: Either 'topSites' or 'fullList'
+* * **allowedURLPatterns**: String array of URL patterns
+* * **blockedURLPatterns**: String array of URL patterns
+* * **blockedURLCategories**: object Array of URL Categories [do not modify this list using the API!]
+* * **urlCategoryListSize**: Either 'topSites' or 'fullList'
+* * **ContentFilteringRules**: An object containing the above content filtering rules.
+* * * You cannot use this parameter is you use the above perimeters. This must be used by itself.
+**Examples**
+You must pull the Content Filtering Rules using the function Get-MerakiNetworkContentFilteringRules and then modify the properties of that object.
+
+Adding a new URL to the blocked URL Pattern
+>$cfr = Get-MerakiNetworks | Where-Object {$_.Name -like "*Dallas*} | Get-MerakiNetworkContentFilteringRules
+>$cfr.blockedUrlPatterns += "example.com"
+>Get-MerakiNetworks | Where-Object {$_.Name -like "*Dallas*"} | Update-MerakiNetworkContentFiltering -allowedUrlPatterns $cfr.allowedUrlPattern -blockedUrlPatterns $cfr.blockedUrlPatterns -blockedUrlCategories $cfr.blockedUrlCategories -urlCategoryListSize $cfr.urlCategoryListSize
+
+or
+>Get-MerakiNetworks | Where-Object {$_.like "*Dallas*"} | Update-MerakiNetworkContentFiltering -ContentFilteringRules $cfr
+
   
 ** Get-MerakiOrganizationAdmins**
 * **Description**: Get Organization Administrators
