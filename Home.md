@@ -157,9 +157,8 @@ Adding a new URL to the blocked URL Pattern
 or
 
 >Get-MerakiNetworks | Where-Object {$_.like "*Dallas*"} | Update-MerakiNetworkContentFiltering -ContentFilteringRules $cfr
-
   
-** Get-MerakiOrganizationAdmins**
+**Get-MerakiOrganizationAdmins**
 * **Description**: Get Organization Administrators
 * **Parameters**
 * * **OrgID**: Organization Id. If omitted, then pulled from config file.
