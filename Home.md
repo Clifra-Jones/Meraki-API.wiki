@@ -168,7 +168,7 @@ If you have networks bound to templates, you should update the template and allo
 
 >Get-MerakiOrganizationConfigTemplates | Where-Object ($_.Name -eq "Org-Template"} Update-MerakiNetworkContentFiltering -ContentFilteringRules $cfr
 
-To get a list of network not bound to template use:
+To get a list of networks not bound to template use:
 
 >Get-MerakiNetworks | Where-Object {$_.configTemplateID -eq $null}
 
