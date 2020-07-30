@@ -157,6 +157,21 @@ Adding a new URL to the blocked URL Pattern
 or
 
 >Get-MerakiNetworks | Where-Object {$_.like "*Dallas*"} | Update-MerakiNetworkContentFiltering -ContentFilteringRules $cfr
+
+Updating Templates
+
+If you have networks bound to templates, you should update the template and allow the template to trickle the changes down to the bound network.
+
+>$cfr = Get-MerakiOrganizationConfigTemplates | Where-object {$_.Name -eq "Org-Tremplate"} | Get-MerakiNetworkContentFilteringRules
+
+>$cfr.clockedUrlPatterns += "example.com"
+
+>Get-MerakiOrganizationConfigTemplates | Where-Object ($_.Name -eq "Org-Template"} Update-MerakiNetworkContentFiltering -ContentFilteringRules $cfr
+
+To get a list of network not bound to template use:
+
+>Get-MerakiNetworks | Where-Object {$_.configTemplateID -eq $null}
+
   
 **Get-MerakiOrganizationAdmins**
 * **Description**: Get Organization Administrators
