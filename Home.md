@@ -236,7 +236,8 @@ Filter logs for changes to the Miami network that occurred between 6/1/2020 and 
 
 Note: You can get a list of event types in use for a network use the Get-MerakiNetworkEventTypes
 
-**Examples**:
+**Examples**
+
 Get content filtering network events for a network.
 >Get-MerakiNetworks |{$_.Name -like "*Dallas*"} | Get-MerakiNetworkEvents -includedEventTypes 'cf_block' -ProductType appliance
 
@@ -244,6 +245,7 @@ Get network events for a specific client
 Get-MerakiNetworkEvents -clientName 'DALJohnDoe'
 
 **Paging**
+
 The maximum number of events you can retrieve per call is 1000. There are many events and 1000 events may only span a time period of a few minutes. To retrieve more events you can use subsequent function calls with the paging parameters.
 
 In the following command we retrieve the the content filtering events for the Dallas network for the month of June.
