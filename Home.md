@@ -224,6 +224,15 @@ Filter logs for changes to the Miami network that occurred between 6/1/2020 and 
 * * **smDeviceName**: System Manager name to filter on.
 * * **smDeviceMac**: System Manager MAC to filter on.
 * * **perPage**: Number of event to retrieve per page. Can be 3-5000, 5000 is default.
+* * **startingAfter**: Get events after this date time.
+* * * If omitted, the call will retrieve the number of events specified by the pageSize parameter prior to the time specified in the endingBefore parameter.
+* * **endingBefore**: Get events ending before this date time.
+* * * If omitted, the call will retrieve the the number of events specified in the pageize parameter after the time specified in the startingAfter parameter.
+* * * If both startingAfter and endingBefore are omitted the call will retrieve the number of events specified in the pageSize parameter prior to the current date, time.
+* * **first**: Get the first result page.
+* * **prev**: Get the previous result page.
+* * **next**: Get the next result page.
+* * **last**: Get the last result page.
 
 Note: You can get a list of event types in use for a network use the Get-MerakiNetworkEventTypes
 
@@ -233,6 +242,24 @@ Get content filtering network events for a network.
 
 Get network events for a specific client
 Get-MerakiNetworkEvents -clientName 'DALJohnDoe'
+
+**Paging**
+The maximum number of events you can retrieve per call is 1000. There are many events and 1000 events may only span a time period of a few minutes. To retrieve more events you can use subsequent function calls with the paging parameters.
+
+In the following command we retrieve the the content filtering events for the Dallas network for the month of June.
+>Get-MerakiNetworks |{$_.Name -like "*Dallas*"} | Get-MerakiNetworkEvents -includedEventTypes 'cf_block' -ProductType appliance -startingAfter "06/01/2020" -endingBefore "06/30/2020" -pageSize 50
+
+This call will retrieve the first 50 events that meet the time span specified. There are significantly more events that meet this criteria. To retrieve the next page of events reissue the call and append the -next paging parameter.
+
+>Get-MerakiNetworks |{$_.Name -like "*Dallas*"} | Get-MerakiNetworkEvents -includedEventTypes 'cf_block' -ProductType appliance -startingAfter "06/01/2020" -endingBefore "06/30/2020" -pageSize 50 -next
+
+If -endingBefore is not specified, -last will retrieve the page prior to the current date & time.
+
+If -startingAfter is not specified, -first will not return a page.
+
+If you issue a subsequent call without a paging parameter, paging is reset.
+
+
 
 **Get-MerakiNetworkEventTypes**
 * **Description**: Get event types in use for a network.
