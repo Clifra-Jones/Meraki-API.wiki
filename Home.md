@@ -286,8 +286,16 @@ If you issue a subsequent call without a paging parameter, paging is reset.
 * **Parameters**:
 * * **id**: Network Id
 * * * Accepts pipeline input
+* * **StartTime**: Starting Date to pull events
+* * **EndDate**: Ending date to pull events
+* * **timespan**: Number of days back to pull event (if used to not use startTime or end Time). Max 365 days
+* * **perPage** Number of events per page.
 
 **Get-MerakiOrganizationSecurityEvents**
 * **Description**: Get security events for the Organization
 * **Parameters**:
 * * **OrgID**: Organization ID. If omitted will be read from configuration file.
+* * **StartTime**: Starting Date to pull events
+* * **EndDate**: Ending date to pull events
+* * **timespan**: Number of days back to pull event (if used to not use startTime or end Time). Max 365 days
+* * **perPage** Number of events per page.
