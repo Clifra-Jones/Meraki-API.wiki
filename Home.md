@@ -299,3 +299,9 @@ If you issue a subsequent call without a paging parameter, paging is reset.
 * * **EndDate**: Ending date to pull events
 * * **timespan**: Number of days back to pull event (if used to not use startTime or end Time). Max 365 days
 * * **perPage** Number of events per page.
+
+**Get-MerakiNetworkApplianceStaticRoutes**
+* **Description**: Get static routes for a network appliance.
+* **Parameters**:
+* * **id**: Network ID
+* * * Accepts pipeline input.
